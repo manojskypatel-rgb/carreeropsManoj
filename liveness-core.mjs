@@ -9,6 +9,9 @@ const HARD_EXPIRED_PATTERNS = [
   /this job (listing )?is closed/i,
   /job (listing )?not found/i,
   /the page you are looking for doesn.t exist/i,
+  /applications? (have|are) closed/i,
+  /applications? closed for this job/i,
+  /closed on \w+ \d+/i,
   /diese stelle (ist )?(nicht mehr|bereits) besetzt/i,
   /offre (expirée|n'est plus disponible)/i,
 ];
